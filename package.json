@@ -1,0 +1,16 @@
+{
+  "name": "christmas-tree-wall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "圣诞树 · 挂件留言墙：10 种卡通圣诞树，挂件立刻可见，留言封存到 12-24 20:00",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "REVEAL_AT=2026-12-01T00:00:00+08:00 node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": ["christmas", "tree", "share", "wall"],
+  "license": "MIT"
+}
